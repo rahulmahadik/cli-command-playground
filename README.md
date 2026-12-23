@@ -1,41 +1,41 @@
 # CLI Commands Cheatsheet & Practice Platform
 
-[![Tools](https://img.shields.io/badge/CLI_Tools-105+-blue?style=for-the-badge)](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=badge)
-[![Commands](https://img.shields.io/badge/Commands-5000+-green?style=for-the-badge)](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=badge)
+[![Tools](https://img.shields.io/badge/CLI_Tools-106+-blue?style=for-the-badge)](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=badge)
+[![Commands](https://img.shields.io/badge/Commands-4000+-green?style=for-the-badge)](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=badge)
 [![Practice](https://img.shields.io/badge/Practice-Free-orange?style=for-the-badge)](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=badge)
 
-**The most comprehensive CLI commands reference and interactive practice platform.** Learn, practice, and master 105+ command-line tools — from Git and Docker to Kubernetes, AWS, Terraform, and beyond.
+**The most comprehensive CLI commands reference and interactive practice platform.** Learn, practice, and master 106+ command-line tools, from Git and Docker to Kubernetes, AWS, Terraform, and beyond.
 
-> Built by [Rahul Mahadik](https://www.linkedin.com/in/rahulmahadik/) at [TechnoScripts](https://technoscripts.com/?utm_source=github&utm_medium=repository&utm_campaign=home) — a developer-first learning platform for CLI mastery.
+> Built by [Rahul Mahadik](https://www.linkedin.com/in/rahulmahadik/) at [TechnoScripts](https://technoscripts.com/?utm_source=github&utm_medium=repository&utm_campaign=home), a developer-first learning platform for CLI mastery.
 
 ---
 
 ## Why Command Playground?
 
-Learning CLI commands by Googling them one at a time is slow, scattered, and easy to forget. **Command Playground** brings everything together — learn, practice, and master 105+ CLI tools in one place, completely free.
+Learning CLI commands by Googling them one at a time is slow, scattered, and easy to forget. **Command Playground** brings everything together, learn, practice, and master 106+ CLI tools in one place, completely free.
 
-Whether you're a **student** learning the terminal for the first time, a **developer** switching to a new tool like Docker or Kubernetes, or a **DevOps engineer** preparing for interviews — this platform is built for you.
+Whether you're a **student** learning the terminal for the first time, a **developer** switching to a new tool like Docker or Kubernetes, or a **DevOps engineer** preparing for interviews, this platform is built for you.
 
 ### What Makes It Different
 
-- **Not just a cheatsheet** — it's a complete learning platform with interactive practice, quizzes, typing challenges, and AI assistance
-- **105+ tools in one place** — from beginner tools (Git, Linux, Python) to advanced (Kubernetes, Terraform, Helm, Argo CD)
-- **5,000+ real commands** — every command is pulled from official documentation with accurate syntax
-- **Works in your browser** — no installations, no setup, no sign-ups required
+- **Not just a cheatsheet:** it's a complete learning platform with interactive practice, quizzes, typing challenges, and AI assistance
+- **106+ tools in one place:** from beginner tools (Git, Linux, Python) to advanced (Kubernetes, Terraform, Helm, Argo CD)
+- **4,000+ real commands, 12,000+ accepted answers:** every command comes from official documentation, and most questions accept several correct forms
+- **Works in your browser:** no installations, no setup, no sign-ups required
 
 ---
 
 ## Features
 
 ### Interactive CLI Terminal
-Practice commands in a **browser-based terminal** that simulates real CLI environments. Each tool has guided questions that test your knowledge — type the correct command, get instant feedback, and learn by doing. No need to install anything on your machine.
+Practice commands in a **browser-based terminal** that simulates real CLI environments. Each tool has guided questions that test your knowledge, type the correct command, get instant feedback, and learn by doing. No need to install anything on your machine.
 
 [Start Practicing →](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=feature-cli)
 
 ### Quiz Mode with Score Tracking
-Each tool comes with **timed CLI quizzes** — answer questions about commands, flags, and options. Track your score, see which commands you missed, and retry until you master them. Great for interview prep and self-assessment.
+Each tool comes with **timed CLI quizzes:** answer questions about commands, flags, and options. Track your score, see which commands you missed, and retry until you master them. Great for interview prep and self-assessment.
 
-### PDF Cheatsheets — Print & Pin
+### PDF Cheatsheets: Print & Pin
 Every tool has a beautifully formatted, **printable A4 PDF cheatsheet** with all commands organized by category. Download them, print them, and pin them next to your monitor for quick reference.
 
 [Browse All Cheatsheets →](https://technoscripts.com/command-playground/cheatsheets/?utm_source=github&utm_medium=repository&utm_campaign=feature-cheatsheet)
@@ -46,7 +46,7 @@ Improve your **command-line typing speed** by typing real commands against a tim
 [Start Typing Practice →](https://technoscripts.com/command-playground/typing-practice/?utm_source=github&utm_medium=repository&utm_campaign=feature-typing)
 
 ### AI Command Assistant
-Don't know the right command? **Ask in plain English** and get the exact CLI command with a clear explanation. The AI assistant understands context across all 105+ tools — no more digging through man pages or Stack Overflow.
+Don't know the right command? **Ask in plain English** and get the exact CLI command with a clear explanation. The AI assistant understands context across all 106+ tools, no more digging through man pages or Stack Overflow.
 
 [Try the AI Assistant →](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=feature-ai#open-ai)
 
@@ -56,15 +56,15 @@ Don't know the right command? **Ask in plain English** and get the exact CLI com
 
 | Audience | How It Helps |
 |----------|-------------|
-| **Students & Beginners** | Learn CLI from scratch with guided practice — start with Git, Linux, or Python and work your way up |
+| **Students & Beginners** | Learn CLI from scratch with guided practice, start with Git, Linux, or Python and work your way up |
 | **Developers** | Quickly pick up new tools (Docker, Kubernetes, AWS CLI) with hands-on practice instead of reading docs |
-| **DevOps & SRE Engineers** | Master Terraform, Helm, Ansible, and CI/CD tools — practice the commands you use daily |
-| **Interview Candidates** | Prepare for DevOps and backend interviews — many companies test CLI proficiency on the spot |
+| **DevOps & SRE Engineers** | Master Terraform, Helm, Ansible, and CI/CD tools, practice the commands you use daily |
+| **Interview Candidates** | Prepare for DevOps and backend interviews, many companies test CLI proficiency on the spot |
 | **Teams & Bootcamps** | Use as a training resource for onboarding engineers or running workshops |
 
 ---
 
-## All 105+ CLI Tools
+## All 106+ CLI Tools
 
 ### Version Control
 
@@ -257,7 +257,7 @@ Don't know the right command? **Ask in plain English** and get the exact CLI com
 
 | Resource | Link |
 |----------|------|
-| **All Tools Directory** | [Browse 105+ CLI Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All Tools Directory** | [Browse 106+ CLI Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 | **All Cheatsheets** | [Download PDF Cheatsheets](https://technoscripts.com/cheatsheets/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheets) |
 | **Typing Practice** | [CLI Typing Challenge](https://technoscripts.com/typing-practice/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
 | **Interactive Terminal** | [Start Practicing](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=terminal) |
@@ -274,7 +274,7 @@ Not sure about a command? The built-in **AI Assistant** on Command Playground ca
 - *"What's the Docker command to list running containers?"*
 - *"How to create a Kubernetes deployment?"*
 
-[Try the AI Assistant](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=ai-assistant#open-ai) — it's free, no sign-up required.
+[Try the AI Assistant](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=ai-assistant#open-ai), it's free, no sign-up required.
 
 ---
 
@@ -290,11 +290,11 @@ Not sure about a command? The built-in **AI Assistant** on Command Playground ca
 
 ## How to Get Started
 
-1. **Pick a tool** from the table above — click **Practice** to open the interactive terminal, **Cheatsheet** to download the PDF, or **Typing** to start a typing challenge
-2. **Practice in your browser** — answer CLI questions, type commands, and get instant feedback without installing anything
-3. **Download & print** — grab the PDF cheatsheet for any tool and keep it at your desk
-4. **Ask the AI** — stuck on a command? Ask in plain English and get the exact syntax with explanation
-5. **Track your progress** — earn typing ranks, improve quiz scores, and build CLI muscle memory over time
+1. **Pick a tool** from the table above, click **Practice** to open the interactive terminal, **Cheatsheet** to download the PDF, or **Typing** to start a typing challenge
+2. **Practice in your browser:** answer CLI questions, type commands, and get instant feedback without installing anything
+3. **Download & print:** grab the PDF cheatsheet for any tool and keep it at your desk
+4. **Ask the AI:** stuck on a command? Ask in plain English and get the exact syntax with explanation
+5. **Track your progress:** earn typing ranks, improve quiz scores, and build CLI muscle memory over time
 
 ---
 

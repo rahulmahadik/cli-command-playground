@@ -49,7 +49,7 @@
 | **Practice Kotlin interactively** | [Open Terminal](https://technoscripts.com/cli/kotlin/?utm_source=github&utm_medium=repository&utm_campaign=cli-practice) |
 | **Download PDF Cheatsheet** | [Get Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/kotlin-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet) |
 | **Typing Practice** | [Type Kotlin Commands](https://technoscripts.com/command-playground/typing-practice/kotlin/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
-| **All 105+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All 106+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 
 ---
 

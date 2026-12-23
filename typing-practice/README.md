@@ -1,4 +1,4 @@
-# CLI Typing Practice — Type Real Commands, Track Your Speed
+# CLI Typing Practice: Type Real Commands, Track Your Speed
 
 > Improve your command-line typing speed by typing real CLI commands against a timer. Track WPM, accuracy, and earn ranks from Beginner to Legend.
 
@@ -10,7 +10,7 @@ Pick a tool and start typing:
 
 ### Most Popular
 
-Here are 8 of the most popular tools — **105+ tools are available on the full platform.**
+Here are 8 of the most popular tools: **106+ tools are available on the full platform.**
 
 | Tool | Start Typing |
 |------|-------------|
@@ -23,9 +23,9 @@ Here are 8 of the most popular tools — **105+ tools are available on the full 
 | **Node.js** | [Type Node.js Commands](https://technoscripts.com/command-playground/typing-practice/nodejs/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
 | **Terraform** | [Type Terraform Commands](https://technoscripts.com/command-playground/typing-practice/terraform/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
 
-> **Want more?** These are just the highlights. Explore all 105+ tools with hundreds of commands each on the full platform.
+> **Want more?** These are just the highlights. Explore all 106+ tools with hundreds of commands each on the full platform.
 
-### Explore All 105+ Tools
+### Explore All 106+ Tools
 
 [Browse all tools for typing practice →](https://technoscripts.com/command-playground/typing-practice/?utm_source=github&utm_medium=repository&utm_campaign=typing-all)
 
@@ -34,9 +34,9 @@ Here are 8 of the most popular tools — **105+ tools are available on the full 
 ## How It Works
 
 1. **Pick a tool** (or multiple tools) from the dropdown
-2. **Choose a timer** — 30s, 60s, or 120s
+2. **Choose a timer**: 30s, 60s, or 120s
 3. **Type the commands** shown on screen as fast as you can
-4. **Get your results** — WPM, accuracy, streak, and rank
+4. **Get your results**: WPM, accuracy, streak, and rank
 
 ## Ranking System
 
@@ -51,18 +51,18 @@ Here are 8 of the most popular tools — **105+ tools are available on the full 
 
 ## Why Practice CLI Typing?
 
-- **Interview prep** — DevOps interviews often test your speed on the terminal
-- **Productivity** — Faster typing = less time fighting the command line
-- **Muscle memory** — Type `kubectl get pods` without thinking
-- **Fun challenge** — Compete with yourself and share results
+- **Interview prep**: DevOps interviews often test your speed on the terminal
+- **Productivity**: Faster typing = less time fighting the command line
+- **Muscle memory**: Type `kubectl get pods` without thinking
+- **Fun challenge**: Compete with yourself and share results
 
 ---
 
 ## Also Available
 
-- [Interactive CLI Terminal](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta) — Practice commands with quizzes
-- [PDF Cheatsheets](https://technoscripts.com/command-playground/cheatsheets/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta) — Printable quick reference
-- [All 105+ Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta) — Browse the full directory
+- [Interactive CLI Terminal](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta): Practice commands with quizzes
+- [PDF Cheatsheets](https://technoscripts.com/command-playground/cheatsheets/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta): Printable quick reference
+- [All 106+ Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=typing-cta): Browse the full directory
 
 ---
 

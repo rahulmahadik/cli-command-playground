@@ -46,7 +46,7 @@
 | **Practice Node.js interactively** | [Open Terminal](https://technoscripts.com/cli/nodejs/?utm_source=github&utm_medium=repository&utm_campaign=cli-practice) |
 | **Download PDF Cheatsheet** | [Get Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/nodejs-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet) |
 | **Typing Practice** | [Type Node.js Commands](https://technoscripts.com/command-playground/typing-practice/nodejs/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
-| **All 105+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All 106+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## Quick Reference
 
-> **Preview** — This is a curated selection of key commands. Explore the full command list with examples, practice exercises, and more on [Command Playground](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=explore-all).
+> **Preview**: This is a curated selection of key commands. Explore the full command list with examples, practice exercises, and more on [Command Playground](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=explore-all).
 
 | Command | Description |
 |---------|-------------|
@@ -17,10 +17,22 @@
 | `/model` | Switch the AI model |
 | `/feedback` | Provide feedback on suggestions |
 | `/mcp` | Manage MCP server connections |
-| `gh copilot suggest` | Get shell command suggestions |
-| `gh copilot explain` | Explain a command in plain English |
-| `ghcs` | Shorthand for copilot suggest |
-| `ghce` | Shorthand for copilot explain |
+| `copilot mcp add` | Register an MCP server from the shell |
+| `/mcp add` | Add an MCP server from inside a session |
+| `/agent` | Pick from the available custom agents |
+| `--agent=NAME` | Start on a specific custom agent |
+| `copilot --cloud` | Run the session in the cloud |
+| `--allow-all` | Enable all permissions at once |
+| `--yolo` | Documented alias for `--allow-all` |
+| `/sandbox enable` | Turn on local sandboxing |
+| `/every` | Schedule a prompt to repeat at an interval |
+| `/after` | Schedule a one-shot prompt after a delay |
+| `/compact` | Compress conversation history to free context |
+| `/context` | Show how the session context is being used |
+| `/usage` | Report your usage |
+| `/add-dir` | Add another directory to the session |
+| `/settings` | Read or change a setting in place |
+| `Shift+Tab` | Cycle in and out of plan mode |
 | `/explain` | Explain selected code in VS Code |
 | `/fix` | Fix issues in selected code |
 | `/tests` | Generate tests for selected code |
@@ -102,7 +114,7 @@
 | **Practice GitHub Copilot interactively** | [Open Terminal](https://technoscripts.com/cli/github-copilot/?utm_source=github&utm_medium=repository&utm_campaign=cli-practice) |
 | **Download PDF Cheatsheet** | [Get Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/github-copilot-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet) |
 | **Typing Practice** | [Type GitHub Copilot Commands](https://technoscripts.com/command-playground/typing-practice/github-copilot/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
-| **All 105+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All 106+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 
 ---
 

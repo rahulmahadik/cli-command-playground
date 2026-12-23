@@ -42,7 +42,7 @@
 | **Practice Helm interactively** | [Open Terminal](https://technoscripts.com/cli/helm/?utm_source=github&utm_medium=repository&utm_campaign=cli-practice) |
 | **Download PDF Cheatsheet** | [Get Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/helm-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet) |
 | **Typing Practice** | [Type Helm Commands](https://technoscripts.com/command-playground/typing-practice/helm/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
-| **All 105+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All 106+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 
 ---
 

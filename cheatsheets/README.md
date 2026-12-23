@@ -1,6 +1,6 @@
-# CLI Cheatsheets — Downloadable PDF Collection
+# CLI Cheatsheets: Downloadable PDF Collection
 
-> Free, printable A4 PDF cheatsheets for 105+ command-line tools. Pin them next to your monitor.
+> Free, printable A4 PDF cheatsheets for 106+ command-line tools. Pin them next to your monitor.
 
 ---
 
@@ -140,6 +140,7 @@ Every cheatsheet is a single-page A4 PDF with the most essential commands organi
 ### Developer Tools
 - [GitHub CLI Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/github-cli-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
 - [GitHub Copilot Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/github-copilot-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
+- [Claude Code Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/claude-code-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
 - [GitLab CLI Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/gitlab-cli-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
 - [Bitbucket CLI Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/bitbucket-cli-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
 - [JFrog CLI Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/jfrog-cli-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet)
@@ -160,11 +161,11 @@ All cheatsheets are free. No sign-up required.
 
 ## Want to Practice These Commands?
 
-Don't just read them — practice them interactively:
+Don't just read them: practice them interactively:
 
-- [Interactive CLI Terminal](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta) — Practice in a browser-based terminal
-- [CLI Typing Challenge](https://technoscripts.com/command-playground/typing-practice/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta) — Improve your typing speed
-- [Browse All 105+ Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta) — Find your tool
+- [Interactive CLI Terminal](https://technoscripts.com/cli/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta): Practice in a browser-based terminal
+- [CLI Typing Challenge](https://technoscripts.com/command-playground/typing-practice/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta): Improve your typing speed
+- [Browse All 106+ Tools](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet-cta): Find your tool
 
 ---
 

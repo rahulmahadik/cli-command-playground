@@ -46,7 +46,7 @@
 | **Practice Perforce interactively** | [Open Terminal](https://technoscripts.com/cli/perforce/?utm_source=github&utm_medium=repository&utm_campaign=cli-practice) |
 | **Download PDF Cheatsheet** | [Get Cheatsheet](https://technoscripts.com/command-playground/cheatsheet/perforce-commands/?utm_source=github&utm_medium=repository&utm_campaign=cheatsheet) |
 | **Typing Practice** | [Type Perforce Commands](https://technoscripts.com/command-playground/typing-practice/perforce/?utm_source=github&utm_medium=repository&utm_campaign=typing) |
-| **All 105+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
+| **All 106+ CLI Tools** | [Browse Tools Directory](https://technoscripts.com/command-playground/?utm_source=github&utm_medium=repository&utm_campaign=tools-directory) |
 
 ---
 
